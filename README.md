@@ -1,24 +1,6 @@
-# README
+# The Rails and Hotwire Codex
 
-This README would normally document whatever steps are necessary to get the
-application up and running.
+Version 1.1.2
 
-Things you may want to cover:
+28/06/2025 - Page 78 (92 of 925)
 
-* Ruby version
-
-* System dependencies
-
-* Configuration
-
-* Database creation
-
-* Database initialization
-
-* How to run the test suite
-
-* Services (job queues, cache servers, search engines, etc.)
-
-* Deployment instructions
-
-* ...
